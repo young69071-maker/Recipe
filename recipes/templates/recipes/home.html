@@ -1,0 +1,11 @@
+{% extends 'recipes/base.html' %}
+
+{% block title %}Home - Recipe Book{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h2>Welcome to Your Digital Recipe Book!</h2>
+    <p>Discover delicious recipes, organize your cooking, and find inspiration for your next meal.</p>
+    <a href="{% url 'recipe_list' %}" class="btn">View All Recipes</a>
+</section>
+{% endblock %}
